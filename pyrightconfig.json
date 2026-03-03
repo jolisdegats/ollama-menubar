@@ -1,0 +1,7 @@
+{
+  "extraPaths": ["/opt/homebrew/lib/python3.11/site-packages"],
+  "typeCheckingMode": "basic",
+  "reportAttributeAccessIssue": "none",
+  "reportPrivateLocalImportUsage": "none",
+  "reportUnusedCallResult": "none"
+}
